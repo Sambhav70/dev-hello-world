@@ -1,0 +1,11 @@
+modules:
+  jira:issuePanel:
+    - key: dev-hello-world-hello-world-panel
+      function: main
+      title: dev-hello-world
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  function:
+    - key: main
+      handler: index.run
+app:
+  id: ari:cloud:ecosystem::app/ca343049-7d84-4718-b73c-13930ac2cab4
